@@ -1,0 +1,11 @@
+{
+  "name": "codex-context-tide",
+  "version": "0.1.0",
+  "displayName": "CODEX 潮汐检查点",
+  "description": "为杀戮尖塔2长会话建立200K上下文检查点和战斗账本，配合CODEX原生压缩使用。",
+  "entrypoint": "scripts/codex_tide.py",
+  "nativeCompaction": "delegated",
+  "automaticHooks": false,
+  "thresholds": {"warnTokens": 180000, "triggerTokens": 200000, "tailTargetTokens": 15000},
+  "scope": "workspace"
+}
